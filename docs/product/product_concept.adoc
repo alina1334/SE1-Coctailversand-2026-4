@@ -19,10 +19,7 @@ _Warum wird dieses Produkt gebaut? Welches Problem existiert heute, und warum is
 Dieser Abschnitt beschreibt den Ausgangszustand und den Handlungsbedarf — ohne bereits eine
 Lösung zu nennen. 3–5 Sätze genügen._
 
-[Hier die Ausgangssituation und den Handlungsbedarf beschreiben. Beispiel:
-„Studierende an der Hochschule haben heute keinen zentralen Überblick über verfügbare
-Lernräume. Die Suche nach freien Plätzen kostet täglich wertvolle Zeit und führt zu Frust.
-Eine einfache, mobil nutzbare Lösung fehlt bisher."]
+Barbetreiber will ihre Coctails nicht nur vor Ort verkaufen, sondern auch durch Online-Shop. Die Bars öffnen immer gegen 17 Uhr, deshalb sollen die Mitarbeiter die Möglichkeit haben, bis dieser Zeit die Bestellungen bearbeiten zu können. Diese System soll die Zeit sparen, ein Übersicht über Bestellungen zu geben und Coctails zu organisieren, und möglichst benutzerfreundlich sein und die Kommunikation mit Kunden zu ermöglichen.     
 
 == Produktvision
 
@@ -43,6 +40,8 @@ bietet unser Produkt [entscheidender Unterschied].
 ____
 
 //Beispiel: Für Studierende der HTWD, die zu wenig Zeit in der Mittagspause zum Essen haben, ist Flying Burger ein  Lieferdient für Burger, der per Drohne liefert. Anders als landgestützte Lieferdienste kann unser Produkt durchs Fenster direkt in den Hörsaal liefern.
+
+Für Bartreibende, die Problemen mit Verwaltung und langsamer Organisation haben, ist die Coctail@Home ein Online-System Dienst, mit der man gute Überblick über einige wichtige Geschäftsprozesse hat. Im Gegensatz zu den anderen Online-Diesten, ist unsere Produkt sehr benutzerfreundlich, brauch wenig Zeit zum Systemerlernen effizient und hat eine gute Übersicht zu den wichtigen Punkten. 
 
 NOTE: Das Visions-Statement kann im Team mit der „Elevator Pitch"-Methode oder dem „Future Press Release"-Format erarbeitet werden.
 
